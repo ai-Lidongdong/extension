@@ -1,0 +1,1 @@
+export const LOGO = "https://dongdong-web3.oss-cn-hangzhou.aliyuncs.com/images/symbol-new.svg"
